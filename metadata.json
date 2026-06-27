@@ -1,0 +1,8 @@
+{
+  "name": "Quilonix",
+  "description": "Official global website for Quilonix, a premium technology company building intelligent software, AI systems, and cloud solutions of the future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
